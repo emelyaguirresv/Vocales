@@ -1,0 +1,30 @@
+## Visual Studio y Archivos de Usuario
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Carpetas de compilación (.NET / MAUI)
+bin/
+obj/
+
+## Archivos generados por paquetes y dependencias
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Log]s/
+.nuget/
+
+## Específico de plataformas móviles (Android / iOS)
+*.apk
+*.aab
+*.ipa
+.pub/
+.dart_tool/
+
+## Herramientas de Mac / Xamarin / MAUI
+.DS_Store
+/
